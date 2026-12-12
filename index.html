@@ -3,7 +3,11 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>دعوة زفاف</title>
+<title>Sahy event</title>
+<meta property="og:title" content="Sahy event">
+<meta property="og:site_name" content="Sahy event">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Cairo:wght@400;600;700;900&display=swap" rel="stylesheet">
 <style>
@@ -197,7 +201,7 @@ function tick(){if(DEL)return;let t=Math.max(0,new Date(C.date)-new Date());
  $('d').textContent=Math.floor(t/864e5);$('h').textContent=Math.floor(t/36e5)%24;$('m').textContent=Math.floor(t/6e4)%60;$('s').textContent=Math.floor(t/1e3)%60}
 function esc(s){return String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]))}
 function render(){
- $('n1').textContent=C.n1;$('n2').textContent=C.n2;document.title=C.inv+' '+C.n1+' و'+C.n2;$('kind').textContent=C.kind;$('inv').textContent=C.inv;$('portrait').style.display=C.noPhoto?'none':'';$('gsec').style.display=C.noGal?'none':'';
+ $('n1').textContent=C.n1;$('n2').textContent=C.n2;document.title=KEY?(C.inv+(C.n1?' '+C.n1:'')+(C.n2?' و'+C.n2:'')):'Sahy event';$('kind').textContent=C.kind;$('inv').textContent=C.inv;$('portrait').style.display=C.noPhoto?'none':'';$('gsec').style.display=C.noGal?'none':'';
  document.querySelectorAll('[data-n2]').forEach(e=>e.textContent=C.n1+' & '+C.n2);
  $('tagline').textContent=C.tag;$('c1').textContent='📅 '+C.dateText;$('c2').textContent='📍 '+C.venue;$('c3').textContent='🏠 '+C.addr;
  $('story').textContent=C.story;$('tl').innerHTML=C.tl.map(x=>`<div><b>${esc(x.t)}</b><br>${esc(x.d)}</div>`).join('');
