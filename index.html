@@ -39,7 +39,7 @@ h2{font-size:2rem;color:var(--red);margin-bottom:8px}
 .names{font-size:clamp(3.6rem,16vw,6.4rem);line-height:1.15;color:var(--ink);font-weight:700}
 .names .amp{display:block;color:var(--gold);font-size:.45em}
 .sub{margin:16px 0 28px;color:#6b4a52}
-.portrait{width:210px;height:210px;border-radius:50%;border:6px solid #fff;box-shadow:0 14px 40px rgba(179,18,47,.25),0 0 0 2px var(--gold);background:linear-gradient(135deg,#f9b4c2,#e11d48);display:grid;place-items:center;font-size:4.5rem;color:#fff;font-family:'Amiri'}
+.portrait{position:relative;overflow:hidden;width:210px;height:210px;border-radius:50%;border:6px solid #fff;box-shadow:0 14px 40px rgba(179,18,47,.25),0 0 0 2px var(--gold);background:linear-gradient(135deg,#f9b4c2,#e11d48);display:grid;place-items:center;font-size:4.5rem;color:#fff;font-family:'Amiri'}
 .chips{display:flex;gap:10px;flex-wrap:wrap;justify-content:center;margin:26px 0 18px}
 .chip{background:#fff;border-radius:30px;padding:8px 16px;font-size:.9rem;box-shadow:0 3px 12px rgba(0,0,0,.07)}
 .petal{position:absolute;top:-30px;font-size:1.2rem;opacity:.7;animation:fall linear infinite}
@@ -95,7 +95,7 @@ footer .names{font-size:1.8rem;color:#fff}
 .thumbs div{position:relative;width:64px;height:64px;background-size:cover;border-radius:8px}
 .thumbs button{position:absolute;top:-4px;left:-4px;background:#b3122f;color:#fff;border:0;border-radius:50%;width:20px;height:20px;cursor:pointer}
 .gal img{width:100%;display:block;border-radius:18px;margin-bottom:12px;break-inside:avoid}
-.portrait img{width:100%;height:100%;object-fit:cover;border-radius:50%}
+.portrait img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 30%;border-radius:50%}
 </style>
 </head>
 <body>
