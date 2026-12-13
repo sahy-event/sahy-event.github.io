@@ -178,7 +178,7 @@ const RPC='https://wslxlbjofsvitrfsvayl.supabase.co/rest/v1/rpc/',RK='sb_publish
 const rpc=(fn,b)=>fetch(RPC+fn,{method:'POST',headers:{apikey:RK,'Content-Type':'application/json'},body:JSON.stringify(b)}).then(r=>{if(!r.ok)throw new Error('rpc '+r.status);return r.json()});
 const delMsg=()=>{document.body.innerHTML='<div style="min-height:100vh;display:flex;align-items:center;justify-content:center;text-align:center;padding:24px;font-size:1.2rem;color:#6b4a52">الدعوة دي اتمسحت ولم تعد متاحة 🌹</div>'};
 let C=Object.assign({},DEF,pick(JSON.parse(localStorage.getItem(LS)||'{}')));
-const REPO='mostafaiisma3il/sahy-event';
+const REPO='sahy-event/sahy-event.github.io';
 const loadCfg=()=>fetch('config.json?'+Date.now()).then(r=>r.ok?r.json():null).then(j=>{if(j&&!localStorage.getItem(LS)){C=Object.assign({},DEF,pick(KEY?(j.inv||{})[KEY]:j));render()}}).catch(()=>{});
 if(KEY)rpc('inv_get',{p_slug:KEY}).then(r=>{HASPASS=!!r.haspass;gEdit();if(r.deleted){DEL=true;if(location.search.indexOf('guest')>=0){delMsg();return}}if(r.cfg&&!localStorage.getItem(LS)){C=Object.assign({},DEF,pick(r.cfg));render()}else if(!r.deleted)loadCfg()}).catch(()=>loadCfg());
 else if(!localStorage.getItem(LS))loadCfg();
